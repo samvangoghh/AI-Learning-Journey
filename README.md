@@ -1,2 +1,2 @@
 # AI-Learning-Journey
-Mein Weg in zum AI Professional 
+180 days to AI mastery - Watch me build
